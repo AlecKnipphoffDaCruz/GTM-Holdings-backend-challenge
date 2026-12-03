@@ -1,0 +1,24 @@
+# Registro de uso de IA
+
+Base para a seção "Uso de Inteligência Artificial" do README (exigida pelo desafio).
+Adicionar uma linha ao fim de cada etapa.
+
+## Ferramentas
+
+- **Claude (chat)** — leitura do enunciado, pesquisa da documentação do gateway, escolha
+  da integração e geração destes arquivos de contexto/planejamento.
+- **Claude Code** — apoio na implementação, testes e documentação, dentro do repositório.
+
+## Log
+
+| Data | Etapa | O que a IA fez | Como validei |
+|---|---|---|---|
+| 03/12 | Planejamento | Resumiu o enunciado, comparou Juntos Se Faz × Pagsmile, levantou a doc do sandbox e propôs arquitetura, estados e plano | Li a doc oficial do gateway e testei o `POST /payments` com curl |
+| | | | |
+
+## Como o código foi revisado e validado (preencher no fim)
+
+- Revisão linha a linha de todo código gerado antes de cada commit
+- Testes automatizados (unitários, WireMock, Testcontainers), incluindo cenários de erro
+- Teste manual de ponta a ponta pelo Swagger UI contra o sandbox real
+- Decisões de arquitetura discutidas e ajustadas por mim (ver `docs/ARQUITETURA.md`)
