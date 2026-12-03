@@ -3,8 +3,8 @@ services:
     image: postgres:16-alpine
     container_name: payments-postgres
     environment:
-      POSTGRES_DB: ${DB_NAME:}
-      POSTGRES_USER: ${DB_USERNAME:}
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USERNAME}
       POSTGRES_PASSWORD: ${DB_PASSWORD}
     ports:
       - "${DB_PORT:-5432}:5432"
