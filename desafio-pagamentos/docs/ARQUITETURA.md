@@ -205,7 +205,7 @@ requisições concorrentes atropelarem o estado; `UNIQUE` em `idempotency_key` e
 - Autenticação simples por **API key** (`X-API-Key`, valor em `APP_API_KEY`), via filtro do
   Spring Security; Swagger e `/actuator/health` liberados. Opcional e só se der tempo.
   Swagger configurado com o esquema de segurança para dar pra testar pelo "Authorize".
-- Segredos só por env; `application.yml` usa `${VAR}` sem default para segredos.
+- Segredos só por env; `application.properties` usa `${VAR}` sem default para segredos.
 - Logs estruturados (JSON via `logstash-logback-encoder` ou o structured logging nativo do
   Spring Boot 3.4+), com `paymentId` no MDC. Nunca logar token, API key nem e-mail completo.
 - Sem stack trace em respostas; `server.error.include-stacktrace=never`.

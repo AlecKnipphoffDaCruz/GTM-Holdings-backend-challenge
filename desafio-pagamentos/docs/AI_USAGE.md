@@ -14,6 +14,7 @@ Adicionar uma linha ao fim de cada etapa.
 | Data | Etapa | O que a IA fez | Como validei |
 |---|---|---|---|
 | 03/12 | Planejamento | Resumiu o enunciado, comparou Juntos Se Faz × Pagsmile, levantou a doc do sandbox e propôs arquitetura, estados e plano | Li a doc oficial do gateway e testei o `POST /payments` com curl |
+| 03/12 | Setup / banco | Ajustou o `pom.xml` (Java 21, JPA, Flyway, springdoc, Testcontainers, WireMock; removeu Resilience4j), criou `docker-compose.yml` com Postgres, `application.properties`, migrations V1/V2 e teste de contexto com Testcontainers | Build Maven, `docker compose up`, `./mvnw test` aplicando as migrations num Postgres real |
 | | | | |
 
 ## Como o código foi revisado e validado (preencher no fim)
